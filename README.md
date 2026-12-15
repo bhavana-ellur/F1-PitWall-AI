@@ -1,93 +1,130 @@
-# F1 PitWall AI 🏎️
+#  F1 PitWall AI — Race Intelligence Platform
 
-**An AI-powered Formula 1 race intelligence and analytics platform.**
+**Read the Race. Make the Call.**
 
-F1 PitWall AI is a multi-page web application designed to explore historical Formula 1 race data, compare driver performance, visualize telemetry, and generate AI-assisted race strategy insights.
+F1 PitWall AI is an interactive Formula 1 race intelligence platform built with Python and Streamlit. It transforms historical race data into an engineering workspace for exploring driver performance, telemetry, tyre strategy and AI-assisted race analysis.
+
+Live Demo: https://f1-pitwall-ai-udywdrxfqd78jo5az2syy.streamlit.app/
+
+![alt text](image.png)
+
+## Overview
+
+The platform brings together historical Formula 1 data, interactive visualizations and AI-assisted analysis to help users explore race performance and understand strategic decisions.
 
 ## Features
 
 ### 1. Race Control
-- Historical race and driver information.
-- Driver performance and telemetry analysis.
-- Pit-stop and tyre-stint information.
+- Explore historical race sessions and driver positions.
+- View driver timing information and performance.
+- Analyze tyre stints and pit-stop data.
+- Explore individual driver telemetry.
 
 ### 2. Driver Comparison
-- Compare two drivers from the same Grand Prix.
-- Lap-time comparison and time deltas.
-- GPS-based circuit visualizations with animated car markers.
-- Speed, throttle and brake telemetry comparisons.
+- Compare two drivers from the same race session.
+- Visualize their circuit GPS traces.
+- Compare speed, throttle and braking data.
+- Explore lap-level performance differences.
 
 ### 3. Strategy Lab
-- Explore race strategy scenarios.
-- Generate AI-assisted strategy analysis using Google Gemini.
+- Configure race strategy scenarios.
+- Explore tyre and pit-stop strategy decisions.
+- Generate AI-assisted strategy analysis using Gemini.
 
 ### 4. AI Race Engineer
-- AI-assisted Formula 1 questions and race analysis.
+- Interact with an AI-powered race analysis assistant.
+- Ask questions about racing scenarios and strategy.
+- Get AI-generated explanations and insights.
 
-## Technology Stack
+## Tech Stack
 
-- **Language:** Python
-- **Frontend / Application:** Streamlit
-- **Data Processing:** Pandas, NumPy
-- **Visualizations:** Plotly
-- **Historical Race Data:** OpenF1 API
-- **AI Integration:** Google Gemini API
-
-## Run Locally
-
-### 1. Clone the repository
-
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd F1-PitWall-AI
-```
-
-### 2. Create and activate a virtual environment
-
-Windows:
-
-```powershell
-python -m venv .venv
-.venv\Scripts\activate
-```
-
-### 3. Install dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### 4. Configure environment variables
-
-Create a `.env` file in the project root and add your Gemini API key using the variable name expected by the application.
-
-Never commit `.env` or publish API credentials.
-
-### 5. Launch the application
-
-```bash
-streamlit run app.py
-```
-
-## Data Disclaimer
-
-This application uses historical Formula 1 data retrieved through the OpenF1 API. It should not be interpreted as an official live timing or team strategy system.
-
-AI-generated strategy outputs are exploratory estimates and should not be treated as actual team instructions.
+| Category | Technologies |
+|---|---|
+| Language | Python |
+| Frontend | Streamlit |
+| Data Source | OpenF1 API |
+| Visualization | Plotly |
+| AI Integration | Google Gemini API |
+| Data Processing | Pandas, NumPy |
+| Development | VS Code, Git, GitHub |
 
 ## Project Structure
 
 ```text
 F1-PitWall-AI/
+│
 ├── app.py
+├── f1_data.py
 ├── race_control.py
 ├── driver_comparison.py
-├── f1_data.py
 ├── requirements.txt
-├── .gitignore
-└── README.md
+├── README.md
+└── .gitignore
 ```
+
+## Installation and Setup
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/bhavana-ellur/F1-PitWall-AI.git
+cd F1-PitWall-AI
+```
+
+**2. Create a virtual environment**
+
+```bash
+python -m venv .venv
+```
+
+Activate it on Windows:
+
+```bash
+.venv\Scripts\activate
+```
+
+**3. Install dependencies**
+
+```bash
+pip install -r requirements.txt
+```
+
+**4. Configure the Gemini API key**
+
+Create a `.env` file in the project directory if your local configuration uses environment variables:
+
+```env
+GEMINI_API_KEY=your_api_key_here
+```
+
+Never upload your API key or `.env` file to GitHub.
+
+**5. Run the application**
+
+```bash
+streamlit run app.py
+```
+
+Open `http://localhost:8501` in your browser.
+
+## Data Source
+
+This project uses the **OpenF1 API** to retrieve Formula 1 session, driver, lap, position and telemetry data.
+
+Data availability depends on the selected session and API endpoints. The application focuses on historical race analysis and is not a live race-control feed.
+
+## Future Enhancements
+
+- More advanced race strategy simulations.
+- Additional driver performance metrics.
+- Expanded historical race analysis.
+- Improved predictive analytics.
 
 ## Author
 
-Developed as an independent Formula 1 data analytics and AI project.
+**Bhavana Ellur**
+
+B.Tech Computer Science Engineering
+
+GitHub: https://github.com/bhavana-ellur
+
