@@ -6,7 +6,8 @@ F1 PitWall AI is an interactive Formula 1 race intelligence platform built with 
 
 Live Demo: https://f1-pitwall-ai-udywdrxfqd78jo5az2syy.streamlit.app/
 
-<img width="1655" height="828" alt="image" src="https://github.com/user-attachments/assets/edc31fd9-343c-4500-863d-526552f5e70e" />
+<img width="1875" height="887" alt="image" src="https://github.com/user-attachments/assets/fa9cfdf0-4cb5-4a5c-849b-414d417dfdb0" />
+
 
 
 ## Overview
