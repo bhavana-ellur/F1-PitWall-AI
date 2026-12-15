@@ -97,8 +97,6 @@ Create a `.env` file in the project directory if your local configuration uses e
 GEMINI_API_KEY=your_api_key_here
 ```
 
-Never upload your API key or `.env` file to GitHub.
-
 **5. Run the application**
 
 ```bash
